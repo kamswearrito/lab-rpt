@@ -1,0 +1,13 @@
+# Local course notes, reports and credentials
+/references/course-profile.md
+*.local.*
+*.doc*
+*.pdf
+*.zip
+*.png
+*.jpg
+*.ipynb
+*.log
+.env*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+interface:
+  display_name: "实验报告"
+  short_description: "按课程要求完成实验、验证代码和结果，或整理已有记录并检查润色实验报告"
+  default_prompt: "请用 $lab-rpt 按作业模板处理这次实验和报告，核对真实结果与交付材料。"
+policy:
+  allow_implicit_invocation: true
