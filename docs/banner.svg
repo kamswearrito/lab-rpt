@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 238" width="960" height="238" role="img" aria-labelledby="title desc">
+<title id="title">lab-rpt · 中文实验报告助手</title>
+<desc id="desc">从实验记录、代码和图表到可核对的实验报告</desc>
+<defs>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#33516a" stroke-width="1"/></pattern>
+</defs>
+<rect width="960" height="238" rx="18" fill="#102637"/>
+<rect width="960" height="238" rx="18" fill="url(#grid)" opacity=".48"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="48" y="50" fill="#74e4c7" font-size="16" font-weight="bold" letter-spacing="3">CODEX  /  SKILL</text>
+<text x="44" y="137" fill="#f5f8ff" font-size="86" font-weight="bold" letter-spacing="-4">lab-rpt<tspan fill="#74e4c7">.</tspan></text>
+<text x="50" y="195" fill="#d3e6f1" font-size="26" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">从实验记录到中文实验报告</text>
+</g>
+<g transform="translate(658 24) rotate(5 102 92)">
+<rect width="208" height="188" rx="9" fill="#f1f6fb"/>
+<rect x="20" y="19" width="98" height="10" rx="4" fill="#183449"/>
+<path stroke="#afc4d2" stroke-width="5" stroke-linecap="round" d="M22 46H180M22 58H146M22 153H180M22 166H133"/>
+<rect x="20" y="75" width="168" height="60" rx="5" fill="#dbeaf2"/>
+<path d="M32 119L61 100 92 112 126 93 151 104 177 83" fill="none" stroke="#137667" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<g transform="translate(498 70)">
+<rect width="184" height="105" rx="10" fill="#183e51" stroke="#72b3cd"/>
+<circle cx="17" cy="16" r="4" fill="#74e4c7"/><circle cx="31" cy="16" r="4" fill="#ffc06c"/>
+<path d="M16 39L24 46 16 53M33 53H46" fill="none" stroke="#74e4c7" stroke-width="3"/>
+<path d="M57 47H141M17 69H74M17 84H105" stroke="#c0dbe8" stroke-width="5" stroke-linecap="round"/>
+</g>
+<circle cx="858" cy="176" r="33" fill="#74e4c7"/><path d="M842 176L854 188 875 164" stroke="#102637" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
